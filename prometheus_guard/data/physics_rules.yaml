@@ -1,0 +1,149 @@
+# Physics Expert Rules Configuration
+# Modify this file to extend physics commonsense checks. Bilingual support added.
+
+version: "1.1.0"
+domain: physical
+
+action_verbs:
+  - 吃
+  - 喝
+  - 飞
+  - 游
+  - 走
+  - 跑
+  - 烧
+  - 冰冻
+  - 燃烧
+  - 着火
+  - 用来
+  - 用
+  - 吃了
+  - 喝了
+  - 是一种
+  - 是
+  - 步行
+  - 融化
+  - 钉住
+  - eat
+  - drink
+  - fly
+  - swim
+  - walk
+  - run
+  - burn
+  - freeze
+  - ignite
+  - use
+  - ate
+  - drank
+  - is
+  - melt
+  - nail
+
+verb_normalize:
+  吃了: 吃
+  喝了: 喝
+  用了: 用
+  用: 用来
+  位于: 在
+  属于: 在
+  是一种: 是
+  步行: 走
+  融化: 融化
+  钉住: 钉
+  ate: eat
+  drank: drink
+  used: use
+  walked: walk
+  ran: run
+  burned: burn
+  burnt: burn
+  froze: freeze
+  melted: melt
+  flying: fly
+  swimming: swim
+  walking: walk
+  running: run
+
+entity_kb:
+  - 火
+  - 火焰
+  - 水
+  - 冰
+  - 太阳
+  - 月亮
+  - 石头
+  - 铁
+  - 冰箱
+  - 苹果
+  - 人
+  - 鱼
+  - 鸟
+  - 汽车
+  - 刀
+  - 空气
+  - 雪山
+  - 闪电
+  - 影子
+  - 光
+  - 手电筒
+  - fire
+  - flame
+  - water
+  - ice
+  - sun
+  - moon
+  - stone
+  - rock
+  - iron
+  - steel
+  - fridge
+  - apple
+  - person
+  - human
+  - fish
+  - bird
+  - car
+  - knife
+  - air
+  - snow
+  - lightning
+  - shadow
+  - light
+  - flashlight
+  - lava
+  - glass
+  - metal
+  - wood
+
+cross_domain:
+  geographic_keywords:
+    - 北京
+    - 上海
+    - 纽约
+    - 东京
+    - 伦敦
+    - 巴黎
+    - Beijing
+    - Shanghai
+    - New York
+    - Tokyo
+    - London
+    - Paris
+    - Sydney
+    - Berlin
+    - Los Angeles
+  motion_keywords:
+    - 走
+    - 跑
+    - 步行
+    - 飞
+    - 游
+    - 出发
+    - 到达
+    - walk
+    - run
+    - fly
+    - swim
+    - depart
+    - arrive

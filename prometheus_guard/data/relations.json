@@ -1,0 +1,17 @@
+{
+  "description": "Known relation/action list for relation extraction. Bilingual (zh/en). Freely extensible.",
+  "version": "1.1.0",
+  "relations": [
+    "吃", "喝", "走", "跑", "飞", "游", "步行", "在", "位于",
+    "是", "燃烧", "冰冻", "融化", "着火", "钉住", "升高",
+    "提高", "存在", "构成", "沸腾", "结冰",
+    "冻结", "冷却", "加热", "蒸发", "凝结",
+    "eat", "drink", "walk", "run", "fly", "swim", "located",
+    "is", "burn", "freeze", "melt", "ignite", "nail", "rise",
+    "increase", "exist", "constitute", "boil",
+    "cool", "heat", "evaporate", "condense",
+    "diagnose", "treat", "prescribe", "operate",
+    "sue", "prosecute", "defend", "testify",
+    "invest", "trade", "borrow", "lend", "insure"
+  ]
+}

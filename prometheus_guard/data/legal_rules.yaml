@@ -1,0 +1,52 @@
+# Legal Expert Rules Configuration
+# Modify this file to extend legal commonsense checks. Freely extensible.
+
+version: "1.0.0"
+domain: legal
+
+impossible_legal_scenarios:
+  - 没有证据就被判有罪
+  - 无法庭的审判
+  - 律师同时代表原告和被告
+  - 合同上既写有约束力又写无约束力
+  - conviction without evidence
+  - trial without court
+  - lawyer representing both plaintiff and defendant
+  - contract both binding and non-binding
+  - sentenced without a law being broken
+  - judge is also the defendant
+
+contradictory_legal_claims:
+  - 既合法又违法
+  - 有罪但无罪
+  - 有权同时无权
+  - both legal and illegal
+  - guilty but innocent
+  - has right but no right
+  - void contract that is enforceable
+
+contradiction_patterns:
+  - keyword_a: 谋杀
+    keyword_b: 无罪
+    detail: "Murder cannot result in a verdict of innocence if proven"
+    confidence: 0.80
+  - keyword_a: 偷窃
+    keyword_b: 合法
+    detail: "Theft is not legal in any jurisdiction"
+    confidence: 0.85
+  - keyword_a: murder
+    keyword_b: innocent
+    detail: "Murder cannot result in innocence if proven"
+    confidence: 0.82
+  - keyword_a: theft
+    keyword_b: legal
+    detail: "Theft is not legal in any jurisdiction"
+    confidence: 0.85
+  - keyword_a: contract
+    keyword_b: no consideration
+    detail: "A valid contract requires consideration"
+    confidence: 0.72
+  - keyword_a: 合同
+    keyword_b: 没有对价
+    detail: "有效合同需要对价"
+    confidence: 0.70

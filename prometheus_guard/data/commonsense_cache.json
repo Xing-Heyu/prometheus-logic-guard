@@ -1,0 +1,440 @@
+{
+  "太阳": [
+    {"rel": "IsA", "target": "恒星", "weight": 5.0},
+    {"rel": "AtLocation", "target": "天空", "weight": 4.5},
+    {"rel": "AtLocation", "target": "太空", "weight": 5.0},
+    {"rel": "HasProperty", "target": "热", "weight": 6.2},
+    {"rel": "HasProperty", "target": "亮", "weight": 5.8},
+    {"rel": "HasProperty", "target": "远", "weight": 4.0},
+    {"rel": "HasProperty", "target": "大", "weight": 4.5},
+    {"rel": "CapableOf", "target": "发光", "weight": 5.5},
+    {"rel": "CapableOf", "target": "发热", "weight": 5.0}
+  ],
+  "月亮": [
+    {"rel": "IsA", "target": "卫星", "weight": 4.5},
+    {"rel": "AtLocation", "target": "天空", "weight": 4.0},
+    {"rel": "AtLocation", "target": "太空", "weight": 4.5},
+    {"rel": "HasProperty", "target": "亮", "weight": 3.5},
+    {"rel": "HasProperty", "target": "冷", "weight": 3.0},
+    {"rel": "CapableOf", "target": "反光", "weight": 4.0}
+  ],
+  "恒星": [
+    {"rel": "IsA", "target": "天体", "weight": 5.0},
+    {"rel": "AtLocation", "target": "宇宙", "weight": 4.0},
+    {"rel": "HasProperty", "target": "热", "weight": 5.0},
+    {"rel": "CapableOf", "target": "发光", "weight": 5.0}
+  ],
+  "行星": [
+    {"rel": "IsA", "target": "天体", "weight": 5.0},
+    {"rel": "AtLocation", "target": "宇宙", "weight": 4.0}
+  ],
+  "火": [
+    {"rel": "IsA", "target": "现象", "weight": 3.0},
+    {"rel": "HasProperty", "target": "热", "weight": 6.0},
+    {"rel": "HasProperty", "target": "危险", "weight": 4.5},
+    {"rel": "CapableOf", "target": "燃烧", "weight": 5.0},
+    {"rel": "CapableOf", "target": "加热", "weight": 4.5},
+    {"rel": "CapableOf", "target": "照明", "weight": 3.5}
+  ],
+  "火焰": [
+    {"rel": "IsA", "target": "火", "weight": 5.0},
+    {"rel": "HasProperty", "target": "热", "weight": 6.0}
+  ],
+  "冰": [
+    {"rel": "IsA", "target": "固体", "weight": 4.0},
+    {"rel": "MadeOf", "target": "水", "weight": 5.0},
+    {"rel": "HasProperty", "target": "冷", "weight": 6.0},
+    {"rel": "HasProperty", "target": "滑", "weight": 3.5},
+    {"rel": "CapableOf", "target": "冷却", "weight": 4.0},
+    {"rel": "HasPrerequisite", "target": "低温", "weight": 4.5}
+  ],
+  "水": [
+    {"rel": "IsA", "target": "液体", "weight": 5.0},
+    {"rel": "HasProperty", "target": "透明", "weight": 4.5},
+    {"rel": "HasProperty", "target": "湿", "weight": 5.0},
+    {"rel": "HasProperty", "target": "流动", "weight": 4.0},
+    {"rel": "UsedFor", "target": "饮用", "weight": 5.0},
+    {"rel": "UsedFor", "target": "清洗", "weight": 4.0},
+    {"rel": "CapableOf", "target": "灭火", "weight": 4.5}
+  ],
+  "空气": [
+    {"rel": "IsA", "target": "气体", "weight": 5.0},
+    {"rel": "HasProperty", "target": "无形", "weight": 3.5},
+    {"rel": "HasPrerequisite", "target": "生命", "weight": 4.0}
+  ],
+  "光": [
+    {"rel": "IsA", "target": "电磁波", "weight": 3.5},
+    {"rel": "CapableOf", "target": "照明", "weight": 4.5},
+    {"rel": "HasProperty", "target": "亮", "weight": 4.0}
+  ],
+  "影子": [
+    {"rel": "IsA", "target": "现象", "weight": 3.0},
+    {"rel": "HasProperty", "target": "暗", "weight": 3.5},
+    {"rel": "Causes", "target": "光", "weight": 2.5}
+  ],
+  "石头": [
+    {"rel": "IsA", "target": "矿物", "weight": 4.0},
+    {"rel": "HasProperty", "target": "硬", "weight": 5.5},
+    {"rel": "HasProperty", "target": "重", "weight": 4.0},
+    {"rel": "UsedFor", "target": "建筑", "weight": 3.5}
+  ],
+  "木头": [
+    {"rel": "IsA", "target": "材料", "weight": 4.0},
+    {"rel": "MadeOf", "target": "树木", "weight": 4.5},
+    {"rel": "CapableOf", "target": "燃烧", "weight": 4.0},
+    {"rel": "UsedFor", "target": "建筑", "weight": 3.5}
+  ],
+  "金属": [
+    {"rel": "IsA", "target": "材料", "weight": 4.5},
+    {"rel": "HasProperty", "target": "硬", "weight": 5.0},
+    {"rel": "HasProperty", "target": "导电", "weight": 3.5}
+  ],
+  "玻璃": [
+    {"rel": "IsA", "target": "材料", "weight": 4.0},
+    {"rel": "HasProperty", "target": "透明", "weight": 5.0},
+    {"rel": "HasProperty", "target": "易碎", "weight": 4.5}
+  ],
+  "纸": [
+    {"rel": "IsA", "target": "材料", "weight": 4.0},
+    {"rel": "MadeOf", "target": "木头", "weight": 3.5},
+    {"rel": "CapableOf", "target": "燃烧", "weight": 4.5},
+    {"rel": "UsedFor", "target": "书写", "weight": 4.5}
+  ],
+  "布": [
+    {"rel": "IsA", "target": "材料", "weight": 3.5},
+    {"rel": "UsedFor", "target": "穿着", "weight": 4.0}
+  ],
+  "闪电": [
+    {"rel": "IsA", "target": "现象", "weight": 4.0},
+    {"rel": "IsA", "target": "电", "weight": 3.0},
+    {"rel": "HasProperty", "target": "快", "weight": 5.0},
+    {"rel": "HasProperty", "target": "危险", "weight": 4.5},
+    {"rel": "HasProperty", "target": "亮", "weight": 4.0},
+    {"rel": "CapableOf", "target": "击中", "weight": 4.5},
+    {"rel": "CapableOf", "target": "破坏", "weight": 3.5}
+  ],
+  "雪山": [
+    {"rel": "IsA", "target": "山", "weight": 5.0},
+    {"rel": "HasProperty", "target": "冷", "weight": 5.0},
+    {"rel": "HasProperty", "target": "高", "weight": 4.0},
+    {"rel": "MadeOf", "target": "雪", "weight": 4.5}
+  ],
+  "岩浆": [
+    {"rel": "IsA", "target": "液体", "weight": 3.5},
+    {"rel": "HasProperty", "target": "热", "weight": 6.0},
+    {"rel": "HasProperty", "target": "危险", "weight": 5.0},
+    {"rel": "AtLocation", "target": "火山", "weight": 4.5}
+  ],
+  "冰箱": [
+    {"rel": "IsA", "target": "电器", "weight": 4.5},
+    {"rel": "UsedFor", "target": "制冷", "weight": 5.0},
+    {"rel": "UsedFor", "target": "保存食物", "weight": 4.5}
+  ],
+  "吃": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "UsedFor", "target": "摄取营养", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "食物", "weight": 5.0},
+    {"rel": "HasProperty", "target": "咀嚼", "weight": 3.0}
+  ],
+  "喝": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "UsedFor", "target": "摄取水分", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "液体", "weight": 5.0}
+  ],
+  "走": [
+    {"rel": "IsA", "target": "移动", "weight": 4.0},
+    {"rel": "HasProperty", "target": "慢", "weight": 3.0},
+    {"rel": "CapableOf", "target": "位移", "weight": 4.0}
+  ],
+  "跑": [
+    {"rel": "IsA", "target": "移动", "weight": 4.0},
+    {"rel": "HasProperty", "target": "快", "weight": 3.5},
+    {"rel": "CapableOf", "target": "位移", "weight": 4.0}
+  ],
+  "飞": [
+    {"rel": "IsA", "target": "移动", "weight": 4.0},
+    {"rel": "AtLocation", "target": "天空", "weight": 3.5},
+    {"rel": "HasProperty", "target": "快", "weight": 4.0}
+  ],
+  "游泳": [
+    {"rel": "IsA", "target": "运动", "weight": 4.0},
+    {"rel": "AtLocation", "target": "水", "weight": 5.0},
+    {"rel": "CapableOf", "target": "位移", "weight": 3.5}
+  ],
+  "燃烧": [
+    {"rel": "IsA", "target": "化学反应", "weight": 3.5},
+    {"rel": "HasProperty", "target": "热", "weight": 5.0},
+    {"rel": "HasPrerequisite", "target": "可燃物", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "氧气", "weight": 4.0},
+    {"rel": "Causes", "target": "火", "weight": 4.5}
+  ],
+  "冻结": [
+    {"rel": "IsA", "target": "变化", "weight": 3.5},
+    {"rel": "HasProperty", "target": "冷", "weight": 5.0},
+    {"rel": "Causes", "target": "冰", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "低温", "weight": 5.0}
+  ],
+  "融化": [
+    {"rel": "IsA", "target": "变化", "weight": 3.5},
+    {"rel": "HasProperty", "target": "热", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "热量", "weight": 5.0},
+    {"rel": "Causes", "target": "液体", "weight": 3.5}
+  ],
+  "推": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "移动物体", "weight": 4.0}
+  ],
+  "拉": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "移动物体", "weight": 4.0}
+  ],
+  "扔": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "抛射物体", "weight": 3.5}
+  ],
+  "接": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "抓取物体", "weight": 3.5}
+  ],
+  "说": [
+    {"rel": "IsA", "target": "交流", "weight": 4.0},
+    {"rel": "UsedFor", "target": "表达", "weight": 4.5}
+  ],
+  "听": [
+    {"rel": "IsA", "target": "感知", "weight": 3.5},
+    {"rel": "UsedFor", "target": "接收信息", "weight": 4.0}
+  ],
+  "看": [
+    {"rel": "IsA", "target": "感知", "weight": 3.5},
+    {"rel": "UsedFor", "target": "观察", "weight": 4.5}
+  ],
+  "写": [
+    {"rel": "IsA", "target": "动作", "weight": 3.5},
+    {"rel": "UsedFor", "target": "记录", "weight": 4.5}
+  ],
+  "读": [
+    {"rel": "IsA", "target": "动作", "weight": 3.5},
+    {"rel": "UsedFor", "target": "获取知识", "weight": 4.0}
+  ],
+  "买": [
+    {"rel": "IsA", "target": "交易", "weight": 4.0},
+    {"rel": "HasPrerequisite", "target": "钱", "weight": 4.5}
+  ],
+  "卖": [
+    {"rel": "IsA", "target": "交易", "weight": 4.0}
+  ],
+  "给": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "转移物品", "weight": 3.5}
+  ],
+  "拿": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "抓取物品", "weight": 4.0}
+  ],
+  "送": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0},
+    {"rel": "CapableOf", "target": "传递物品", "weight": 3.5}
+  ],
+  "开": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0}
+  ],
+  "关": [
+    {"rel": "IsA", "target": "动作", "weight": 3.0}
+  ],
+  "声音": [
+    {"rel": "IsA", "target": "波", "weight": 3.0},
+    {"rel": "HasProperty", "target": "可听", "weight": 4.0}
+  ],
+  "城市": [
+    {"rel": "IsA", "target": "聚落", "weight": 4.0},
+    {"rel": "HasProperty", "target": "人口密集", "weight": 3.5},
+    {"rel": "PartOf", "target": "国家", "weight": 3.5}
+  ],
+  "国家": [
+    {"rel": "IsA", "target": "政治实体", "weight": 4.0},
+    {"rel": "HasProperty", "target": "主权", "weight": 4.0}
+  ],
+  "北京": [
+    {"rel": "IsA", "target": "城市", "weight": 5.0},
+    {"rel": "PartOf", "target": "中国", "weight": 6.0},
+    {"rel": "IsA", "target": "首都", "weight": 4.5},
+    {"rel": "AtLocation", "target": "中国", "weight": 5.5}
+  ],
+  "上海": [
+    {"rel": "IsA", "target": "城市", "weight": 5.0},
+    {"rel": "PartOf", "target": "中国", "weight": 6.0},
+    {"rel": "AtLocation", "target": "中国", "weight": 5.5}
+  ],
+  "纽约": [
+    {"rel": "IsA", "target": "城市", "weight": 5.0},
+    {"rel": "PartOf", "target": "美国", "weight": 6.0},
+    {"rel": "AtLocation", "target": "美国", "weight": 5.5}
+  ],
+  "伦敦": [
+    {"rel": "IsA", "target": "城市", "weight": 5.0},
+    {"rel": "IsA", "target": "首都", "weight": 4.5},
+    {"rel": "PartOf", "target": "英国", "weight": 6.0},
+    {"rel": "AtLocation", "target": "英国", "weight": 5.5}
+  ],
+  "中国": [
+    {"rel": "IsA", "target": "国家", "weight": 5.0},
+    {"rel": "AtLocation", "target": "亚洲", "weight": 4.5}
+  ],
+  "美国": [
+    {"rel": "IsA", "target": "国家", "weight": 5.0},
+    {"rel": "AtLocation", "target": "北美洲", "weight": 4.5}
+  ],
+  "日本": [
+    {"rel": "IsA", "target": "国家", "weight": 5.0},
+    {"rel": "AtLocation", "target": "亚洲", "weight": 4.5}
+  ],
+  "英国": [
+    {"rel": "IsA", "target": "国家", "weight": 5.0},
+    {"rel": "AtLocation", "target": "欧洲", "weight": 4.5}
+  ],
+  "法国": [
+    {"rel": "IsA", "target": "国家", "weight": 5.0},
+    {"rel": "AtLocation", "target": "欧洲", "weight": 4.5}
+  ],
+  "德国": [
+    {"rel": "IsA", "target": "国家", "weight": 5.0},
+    {"rel": "AtLocation", "target": "欧洲", "weight": 4.5}
+  ],
+  "爱": [
+    {"rel": "IsA", "target": "情感", "weight": 5.0},
+    {"rel": "HasProperty", "target": "强烈", "weight": 4.0},
+    {"rel": "CausesDesire", "target": "接近", "weight": 3.5}
+  ],
+  "恨": [
+    {"rel": "IsA", "target": "情感", "weight": 5.0},
+    {"rel": "HasProperty", "target": "强烈", "weight": 4.0},
+    {"rel": "CausesDesire", "target": "远离", "weight": 3.5}
+  ],
+  "害怕": [
+    {"rel": "IsA", "target": "情感", "weight": 5.0},
+    {"rel": "CausesDesire", "target": "逃避", "weight": 4.0}
+  ],
+  "高兴": [
+    {"rel": "IsA", "target": "情感", "weight": 5.0},
+    {"rel": "HasProperty", "target": "愉快", "weight": 4.5}
+  ],
+  "悲伤": [
+    {"rel": "IsA", "target": "情感", "weight": 5.0},
+    {"rel": "HasProperty", "target": "痛苦", "weight": 4.0}
+  ],
+  "愤怒": [
+    {"rel": "IsA", "target": "情感", "weight": 5.0},
+    {"rel": "HasProperty", "target": "强烈", "weight": 4.5}
+  ],
+  "惊讶": [
+    {"rel": "IsA", "target": "情感", "weight": 4.5}
+  ],
+  "食物": [
+    {"rel": "IsA", "target": "物质", "weight": 4.0},
+    {"rel": "UsedFor", "target": "吃", "weight": 5.5},
+    {"rel": "CapableOf", "target": "提供能量", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "吃", "weight": 4.0}
+  ],
+  "人类": [
+    {"rel": "IsA", "target": "动物", "weight": 4.5},
+    {"rel": "IsA", "target": "哺乳动物", "weight": 4.0},
+    {"rel": "CapableOf", "target": "思考", "weight": 5.0},
+    {"rel": "CapableOf", "target": "说话", "weight": 4.5},
+    {"rel": "CapableOf", "target": "走路", "weight": 4.5},
+    {"rel": "CapableOf", "target": "游泳", "weight": 3.5}
+  ],
+  "鸟": [
+    {"rel": "IsA", "target": "动物", "weight": 5.0},
+    {"rel": "CapableOf", "target": "飞", "weight": 5.5},
+    {"rel": "HasProperty", "target": "有翅膀", "weight": 4.5},
+    {"rel": "AtLocation", "target": "天空", "weight": 3.5}
+  ],
+  "鱼": [
+    {"rel": "IsA", "target": "动物", "weight": 5.0},
+    {"rel": "CapableOf", "target": "游泳", "weight": 5.5},
+    {"rel": "AtLocation", "target": "水", "weight": 5.0},
+    {"rel": "HasProperty", "target": "有鳃", "weight": 4.0}
+  ],
+  "秒": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "分钟": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "小时": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "天": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "周": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "月": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "年": [
+    {"rel": "IsA", "target": "时间单位", "weight": 5.0}
+  ],
+  "早上": [
+    {"rel": "IsA", "target": "时间", "weight": 4.0},
+    {"rel": "PartOf", "target": "天", "weight": 3.5}
+  ],
+  "中午": [
+    {"rel": "IsA", "target": "时间", "weight": 4.0},
+    {"rel": "PartOf", "target": "天", "weight": 3.5}
+  ],
+  "晚上": [
+    {"rel": "IsA", "target": "时间", "weight": 4.0},
+    {"rel": "PartOf", "target": "天", "weight": 3.5}
+  ],
+  "春天": [
+    {"rel": "IsA", "target": "季节", "weight": 5.0},
+    {"rel": "PartOf", "target": "年", "weight": 4.0}
+  ],
+  "夏天": [
+    {"rel": "IsA", "target": "季节", "weight": 5.0},
+    {"rel": "PartOf", "target": "年", "weight": 4.0}
+  ],
+  "秋天": [
+    {"rel": "IsA", "target": "季节", "weight": 5.0},
+    {"rel": "PartOf", "target": "年", "weight": 4.0}
+  ],
+  "冬天": [
+    {"rel": "IsA", "target": "季节", "weight": 5.0},
+    {"rel": "PartOf", "target": "年", "weight": 4.0}
+  ],
+  "知道": [
+    {"rel": "IsA", "target": "认知", "weight": 4.0},
+    {"rel": "HasPrerequisite", "target": "学习", "weight": 3.5}
+  ],
+  "相信": [
+    {"rel": "IsA", "target": "认知", "weight": 4.0}
+  ],
+  "怀疑": [
+    {"rel": "IsA", "target": "认知", "weight": 4.0}
+  ],
+  "忘记": [
+    {"rel": "IsA", "target": "认知", "weight": 4.0}
+  ],
+  "记得": [
+    {"rel": "IsA", "target": "认知", "weight": 4.0}
+  ],
+  "理解": [
+    {"rel": "IsA", "target": "认知", "weight": 4.5},
+    {"rel": "HasPrerequisite", "target": "学习", "weight": 3.5}
+  ],
+  "误解": [
+    {"rel": "IsA", "target": "错误", "weight": 3.5}
+  ],
+  "证明": [
+    {"rel": "IsA", "target": "推理", "weight": 4.0}
+  ],
+  "反驳": [
+    {"rel": "IsA", "target": "论证", "weight": 3.5}
+  ],
+  "呼吸": [
+    {"rel": "IsA", "target": "生理过程", "weight": 4.0},
+    {"rel": "HasPrerequisite", "target": "空气", "weight": 4.5}
+  ]
+}

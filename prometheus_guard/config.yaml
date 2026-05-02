@@ -1,0 +1,57 @@
+# Prometheus LogicGuard - User Configuration Overrides
+# This file contains optional overrides for the default configuration.
+# Defaults are defined in config.py (_DEFAULT_CONFIG). Only specify values
+# you want to change; unspecified fields will use their defaults.
+#
+# All thresholds are in range [0.0, 1.0] unless otherwise noted.
+# For the full list of configurable fields and their defaults, see config.py.
+
+routing:
+  complexity_threshold: 0.3
+  top_k_experts: 3
+  min_expert_score: 0.05
+
+adversarial:
+  score_threshold: 0.5
+  num_proposals: 3
+  collaboration_max_rounds: 3
+
+discriminator:
+  reliability_threshold: 0.5
+
+intuition:
+  threshold: 0.85
+  min_similarity: 0.3
+
+memory:
+  tune_check_interval: 10
+  min_experiences_for_tune: 3
+  tune_batch_size: 5
+
+certainty:
+  accuracy_threshold: 0.8
+
+encoder:
+  model_name: all-MiniLM-L6-v2
+
+commonsense:
+  cache_path: null
+
+experience_memory:
+  storage_dir: "data/experience"
+  max_entries: 100000
+  decay_factor: 0.995
+  min_weight: 0.1
+  trigger_count: 1000
+  top_k_retrieval: 5
+  semantic_threshold: 0.3
+  fusion_weights:
+    semantic: 0.5
+    entity: 0.3
+    type: 0.2
+
+logging:
+  level: "WARNING"
+  log_file: null
+  format: "%(asctime)s [%(name)s] %(levelname)s: %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"

@@ -1,0 +1,30 @@
+{
+  "description": "Known entity list for entity extraction. Bilingual (zh/en). Freely extensible.",
+  "version": "1.1.0",
+  "entities": [
+    "北京", "上海", "纽约", "东京", "伦敦", "巴黎",
+    "中国", "美国", "日本", "英国", "法国", "德国", "俄罗斯",
+    "太阳", "月亮", "水", "冰", "火", "石头", "铁", "光",
+    "闪电", "雪山", "影子", "手电筒", "蜡烛",
+    "北极", "冰盖", "宇宙", "暗物质", "巧克力", "智商",
+    "温度", "文明", "大爆炸", "黄河", "长江", "深圳",
+    "摄氏", "零", "度",
+    "全球", "海洋", "森林", "大气", "气候", "季节",
+    "夏天", "冬天", "秋天", "春天",
+    "人类", "动物", "植物", "细胞", "基因",
+    "地震", "火山", "洪水", "干旱",
+    "Beijing", "Shanghai", "New York", "Tokyo", "London", "Paris",
+    "China", "USA", "Japan", "UK", "France", "Germany", "Russia",
+    "sun", "moon", "water", "ice", "fire", "stone", "iron", "light",
+    "lightning", "snow", "shadow", "flashlight", "candle",
+    "Arctic", "ice cap", "universe", "dark matter", "chocolate",
+    "temperature", "civilization", "Big Bang", "ocean", "forest",
+    "atmosphere", "climate", "season", "summer", "winter",
+    "autumn", "spring", "human", "animal", "plant", "cell", "gene",
+    "earthquake", "volcano", "flood", "drought",
+    "Sydney", "Berlin", "Moscow", "Dubai", "Singapore",
+    "Los Angeles", "Chicago", "San Francisco",
+    "antibiotic", "vaccine", "surgery", "diagnosis",
+    "contract", "warranty", "lawsuit", "patent"
+  ]
+}

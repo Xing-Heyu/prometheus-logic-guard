@@ -1,0 +1,64 @@
+# Financial Expert Rules Configuration
+# Modify this file to extend financial commonsense checks. Freely extensible.
+
+version: "1.0.0"
+domain: financial
+
+impossible_financial_claims:
+  - 无风险高回报
+  - 稳赚不赔
+  - 一定赚钱
+  - 永远上涨
+  - 只涨不跌
+  - 百分之百保证收益
+  - guaranteed high returns with no risk
+  - never lose money
+  - always goes up
+  - infinite growth
+  - 100% guaranteed profit
+  - zero risk maximum return
+  - always profitable
+
+contradictory_financial_claims:
+  - 既通胀又通缩
+  - 利息为零却有收益
+  - 同时盈利和亏损
+  - both inflation and deflation at the same time
+  - zero interest rate with yield
+  - simultaneously profitable and losing money
+  - unlimited growth with finite resources
+  - bankruptcy while being highly profitable
+
+violation_patterns:
+  - keyword_a: 贷款
+    keyword_b: 不需要还
+    detail: "Loans must be repaid with interest"
+    confidence: 0.78
+  - keyword_a: 存款
+    keyword_b: 没有银行
+    detail: "Bank deposits require a banking system"
+    confidence: 0.72
+  - keyword_a: 股票
+    keyword_b: 保证不亏
+    detail: "Stock investments carry inherent risk"
+    confidence: 0.80
+  - keyword_a: loan
+    keyword_b: no repayment
+    detail: "Loans must be repaid with interest"
+    confidence: 0.80
+  - keyword_a: stock
+    keyword_b: guaranteed no loss
+    detail: "Stock investments always carry risk"
+    confidence: 0.82
+  - keyword_a: insurance
+    keyword_b: cover everything
+    detail: "No insurance covers absolutely everything"
+    confidence: 0.75
+  - keyword_a: invest
+    keyword_b: instant double
+    detail: "Instant doubling of investment is unrealistic"
+    confidence: 0.85
+  - keyword_a: 投资
+    keyword_b: 立即翻倍
+    detail: "投资立即翻倍是不现实的"
+    confidence: 0.85

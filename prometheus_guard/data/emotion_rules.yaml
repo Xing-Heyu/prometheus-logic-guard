@@ -1,0 +1,32 @@
+# Emotion Expert Rules Configuration
+# Modify this file to extend emotion contradiction detection. Bilingual support added.
+
+version: "1.1.0"
+domain: emotion
+
+contradictory_emotions:
+  喜欢: [讨厌, 恨]
+  讨厌: [喜欢, 爱]
+  开心: [难过, 伤心]
+  难过: [开心, 高兴]
+  爱: [恨, 讨厌]
+  恨: [爱, 喜欢]
+  高兴: [悲伤, 痛苦]
+  悲伤: [高兴, 快乐]
+  愤怒: [平静, 冷静]
+  害怕: [勇敢, 无畏]
+  love: [hate, loathe, despise]
+  hate: [love, adore, cherish]
+  like: [dislike, hate, detest]
+  dislike: [like, love, enjoy]
+  happy: [sad, unhappy, miserable]
+  sad: [happy, joyful, delighted]
+  angry: [calm, peaceful, serene]
+  afraid: [brave, fearless, courageous]
+  joy: [sorrow, grief, misery]
+  sorrow: [joy, happiness, delight]
+  excited: [bored, indifferent, apathetic]
+  calm: [anxious, agitated, frantic]
+  hopeful: [hopeless, despairing, pessimistic]
+  proud: [ashamed, embarrassed, humiliated]
+  grateful: [resentful, unappreciative]

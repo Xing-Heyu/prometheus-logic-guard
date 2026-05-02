@@ -1,0 +1,118 @@
+{
+  "description": "MetaCognitiveRouter domain keyword configuration for keyword-boosted routing. Freely extensible.",
+  "version": "1.1.0",
+  "boost_per_keyword": 0.2,
+  "categories": {
+    "physical_commonsense": {
+      "keywords": [
+        "燃烧", "冰冻", "融化", "火", "水", "冰", "闪电", "雪山",
+        "太阳", "吃", "喝", "飞", "游", "走", "跑", "着火", "影子",
+        "手电筒", "光", "钉住", "钉", "烈火", "冰窖", "岩浆",
+        "吞", "咽", "恒星", "星球", "月亮", "宇宙", "激光", "锁",
+        "蒸发", "凝结", "沸腾", "结冰", "加热", "冷却", "温度",
+        "重量", "速度", "重力", "浮力",
+        "burn", "freeze", "melt", "fire", "water", "ice", "lightning",
+        "sun", "eat", "drink", "fly", "swim", "walk", "run", "shadow",
+        "flashlight", "light", "nail", "lava", "star", "planet",
+        "moon", "universe", "laser", "lock", "evaporate", "condense",
+        "boil", "heat", "cool", "temperature", "weight", "speed",
+        "gravity", "buoyancy", "ignite", "combust"
+      ]
+    },
+    "spatial_geography": {
+      "keywords": [
+        "北京", "上海", "纽约", "东京", "伦敦", "巴黎", "中国", "美国",
+        "位于", "出发", "到达", "步行", "距离", "城市", "小时", "公里",
+        "深圳", "广州", "杭州", "南京", "成都", "重庆", "武汉",
+        "国家", "省份", "大陆", "海洋", "河流", "山脉",
+        "Beijing", "Shanghai", "New York", "Tokyo", "London", "Paris",
+        "China", "USA", "located", "depart", "arrive", "walk", "distance",
+        "city", "hour", "kilometer", "mile", "country", "province",
+        "continent", "ocean", "river", "mountain", "Sydney", "Berlin",
+        "Moscow", "Dubai", "Singapore", "Hong Kong", "Los Angeles",
+        "Chicago", "San Francisco", "Seoul", "Mumbai", "Toronto"
+      ]
+    },
+    "emotional_psychology": {
+      "keywords": [
+        "喜欢", "讨厌", "爱", "恨", "开心", "难过", "感觉", "矛盾",
+        "冰窖", "烈火", "包围", "如坠", "却又",
+        "悲伤", "愤怒", "害怕", "惊讶", "失望", "感动",
+        "心情", "感受", "态度", "观点", "看法",
+        "love", "hate", "happy", "sad", "angry", "afraid", "surprised",
+        "disappointed", "touched", "feel", "emotion", "contradiction",
+        "mood", "attitude", "opinion", "ambivalent", "conflicted",
+        "joy", "sorrow", "fear", "disgust", "trust", "anticipation"
+      ]
+    },
+    "formal_logic": {
+      "keywords": [
+        "因为", "所以", "如果", "那么", "虽然", "但是", "矛盾", "推理",
+        "所有", "有些", "必然", "不可能", "钉住", "原地",
+        "证明", "推导", "悖论", "等于", "大于", "小于",
+        "前提", "结论", "假设", "论证",
+        "because", "therefore", "if", "then", "although", "but",
+        "contradiction", "reasoning", "all", "some", "necessarily",
+        "impossible", "prove", "derive", "paradox", "equal", "greater",
+        "less", "premise", "conclusion", "assumption", "argument",
+        "hence", "thus", "consequently", "implies", "entails"
+      ]
+    },
+    "temporal_causality": {
+      "keywords": [
+        "昨天", "今天", "明天", "之前", "之后", "先", "后", "时间",
+        "因果", "导致", "只用了",
+        "以前", "以后", "同时", "首先", "其次", "最后",
+        "yesterday", "today", "tomorrow", "before", "after", "first",
+        "then", "time", "cause", "effect", "lead to", "simultaneously",
+        "previously", "subsequently", "meanwhile", "eventually",
+        "prior", "later", "duration", "during", "while"
+      ]
+    },
+    "social_norms": {
+      "keywords": [
+        "不应该", "遵守", "礼貌", "法律", "道德",
+        "规则", "规矩", "习惯", "传统", "禁忌",
+        "should not", "comply", "polite", "law", "moral",
+        "rule", "norm", "custom", "tradition", "taboo",
+        "ethical", "appropriate", "acceptable", "prohibited",
+        "obligation", "duty", "right", "wrong", "forbidden"
+      ]
+    },
+    "medical": {
+      "keywords": [
+        "诊断", "治疗", "药物", "手术", "症状", "疾病",
+        "医院", "医生", "患者", "处方", "感染", "病毒",
+        "细菌", "免疫", "疫苗", "器官", "血液", "心脏",
+        "癌症", "糖尿病", "高血压", "过敏",
+        "diagnosis", "treatment", "medication", "surgery", "symptom",
+        "disease", "hospital", "doctor", "patient", "prescription",
+        "infection", "virus", "bacteria", "immune", "vaccine",
+        "organ", "blood", "heart", "cancer", "diabetes",
+        "hypertension", "allergy", "antibiotic", "therapy"
+      ]
+    },
+    "legal": {
+      "keywords": [
+        "法律", "合同", "违法", "合法", "判", "诉讼", "法院",
+        "律师", "证据", "权利", "义务", "责任", "赔偿",
+        "犯罪", "刑法", "民法", "宪法",
+        "law", "contract", "illegal", "legal", "judge", "lawsuit",
+        "court", "lawyer", "evidence", "right", "obligation",
+        "liability", "compensation", "crime", "criminal", "civil",
+        "constitution", "defendant", "plaintiff", "verdict", "statute"
+      ]
+    },
+    "financial": {
+      "keywords": [
+        "投资", "股票", "基金", "债券", "利息", "贷款", "利率",
+        "银行", "保险", "税收", "预算", "收入", "支出", "利润",
+        "亏损", "资产", "负债", "现金流", "通货膨胀",
+        "invest", "stock", "fund", "bond", "interest", "loan", "rate",
+        "bank", "insurance", "tax", "budget", "income", "expense",
+        "profit", "loss", "asset", "liability", "cash flow",
+        "inflation", "dividend", "portfolio", "mortgage", "credit"
+      ]
+    }
+  }
+}

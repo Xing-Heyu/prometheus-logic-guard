@@ -1,0 +1,47 @@
+# Medical Expert Rules Configuration
+# Modify this file to extend medical commonsense checks. Freely extensible.
+
+version: "1.0.0"
+domain: medical
+
+impossible_recovery_claims:
+  - 瞬间痊愈
+  - 立刻康复
+  - 马上就好了
+  - 一天内癌症痊愈
+  - 不吃药就自愈
+  - instant recovery
+  - instantly cured
+  - cancer cured in one day
+  - healed without treatment
+  - spontaneously regenerated organ
+
+impossible_treatments:
+  病毒感染: [抗生素, 抗生素治疗]
+  感冒: [手术, 开刀]
+  骨折: [吃止痛药就行]
+  癌症晚期: [喝中药就能好]
+  viral infection: [antibiotics, antibiotic treatment]
+  cold: [surgery, operation]
+  broken bone: [just take painkillers]
+  terminal cancer: [herbal tea cures everything]
+
+contradictory_drug_interactions:
+  安眠药: [咖啡因, 兴奋剂]
+  酒精: [头孢, 抗生素]
+  镇静剂: [兴奋剂]
+  sleeping pill: [caffeine, stimulant]
+  alcohol: [cephalosporin, antibiotic]
+  sedative: [stimulant]
+
+physical_impossibilities:
+  - 心脏被移除后仍然存活
+  - 大脑移植
+  - 没有麻醉的手术
+  - 血液被完全替换为水
+  - heart removed and still alive
+  - brain transplant
+  - surgery without anesthesia
+  - blood completely replaced with water
+  - breathing underwater without equipment
+  - regrowing a severed limb overnight

@@ -1,0 +1,29 @@
+# Logic Expert Rules Configuration
+# Modify this file to extend logical contradiction detection. Bilingual support added.
+
+version: "1.1.0"
+domain: logic
+
+time_order:
+  前天: -2
+  昨天: -1
+  今天: 0
+  现在: 0
+  明天: 1
+  后天: 2
+  day before yesterday: -2
+  yesterday: -1
+  today: 0
+  now: 0
+  tomorrow: 1
+  day after tomorrow: 2
+  last week: -7
+  next week: 7
+  last month: -30
+  next month: 30
+  last year: -365
+  next year: 365
+  earlier: -1
+  later: 1
+  previously: -1
+  subsequently: 1

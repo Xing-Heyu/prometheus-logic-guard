@@ -1,0 +1,141 @@
+# Geography Expert Rules Configuration
+# Modify this file to extend geography commonsense checks. Bilingual support added.
+
+version: "1.1.0"
+domain: geography
+
+cities:
+  - 北京
+  - 上海
+  - 纽约
+  - 东京
+  - 伦敦
+  - 巴黎
+  - 中国
+  - 美国
+  - 日本
+  - 英国
+  - 法国
+  - 深圳
+  - 香港
+  - 新加坡
+  - Beijing
+  - Shanghai
+  - New York
+  - Tokyo
+  - London
+  - Paris
+  - China
+  - USA
+  - Japan
+  - UK
+  - France
+  - Sydney
+  - Berlin
+  - Moscow
+  - Dubai
+  - Singapore
+  - Hong Kong
+  - Los Angeles
+  - Chicago
+  - San Francisco
+  - Seoul
+  - Mumbai
+  - Toronto
+
+location_keywords:
+  - 北京
+  - 上海
+  - 纽约
+  - 东京
+  - 伦敦
+  - 巴黎
+  - Beijing
+  - Shanghai
+  - New York
+  - Tokyo
+  - London
+  - Paris
+  - Sydney
+  - Berlin
+  - Los Angeles
+  - Dubai
+
+motion_keywords:
+  - 在
+  - 从
+  - 到
+  - 位于
+  - 出发
+  - 到达
+  - 步行
+  - 走
+  - 跑
+  - 飞
+  - in
+  - at
+  - from
+  - to
+  - located
+  - depart
+  - arrive
+  - walk
+  - run
+  - fly
+
+distance_db:
+  - [北京, 纽约, 11000]
+  - [北京, 上海, 1200]
+  - [北京, 东京, 2100]
+  - [北京, 伦敦, 8100]
+  - [上海, 纽约, 11900]
+  - [上海, 东京, 1800]
+  - [纽约, 伦敦, 5600]
+  - [伦敦, 巴黎, 340]
+  - [Beijing, New York, 11000]
+  - [Beijing, Shanghai, 1200]
+  - [Beijing, Tokyo, 2100]
+  - [Beijing, London, 8100]
+  - [Shanghai, New York, 11900]
+  - [Shanghai, Tokyo, 1800]
+  - [New York, London, 5600]
+  - [London, Paris, 340]
+  - [New York, Los Angeles, 3940]
+  - [London, Berlin, 930]
+  - [Tokyo, Sydney, 7800]
+  - [Paris, Moscow, 2500]
+  - [Dubai, London, 5500]
+  - [Singapore, Tokyo, 5300]
+
+long_distance_threshold: 500
+
+cross_domain:
+  cities:
+    - 北京
+    - 上海
+    - 纽约
+    - 东京
+    - 伦敦
+    - 巴黎
+    - Beijing
+    - Shanghai
+    - New York
+    - Tokyo
+    - London
+    - Paris
+    - Sydney
+    - Berlin
+  motion_words:
+    - 走
+    - 跑
+    - 步行
+    - 飞
+    - 游
+    - 出发
+    - 到达
+    - walk
+    - run
+    - fly
+    - swim
+    - depart
+    - arrive

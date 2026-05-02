@@ -1,0 +1,106 @@
+{
+  "description": "Semantic conflict detection config - impossible concepts and keyword boost patterns. Bilingual (zh/en). Freely extensible.",
+  "version": "1.1.0",
+  "impossible_concepts": {
+    "physical": [
+      "不可能燃烧的东西着火", "不可能冰冻的东西结冰",
+      "不可能被吃的东西被吃掉", "不可能飞的东西飞起来",
+      "不可能游的东西游泳", "不可能走的东西走路",
+      "冷的东西变热", "热的东西变冷", "固体变成气体",
+      "水着火燃烧", "冰燃烧发热", "石头走路移动",
+      "太阳被吃掉", "人飞上天", "鱼走路",
+      "闪电融化雪山冰冻", "闪电冰冻冻结",
+      "火焰冰冻制冷", "用闪电融化冰山雪山",
+      "闪电不能融化冻结", "冰窖烈火同时存在",
+      "冰和火同时出现", "极冷极热同时发生",
+      "不可能融化的东西被融化", "闪电加热升温",
+      "雪山被闪电融化", "冰被火融化加热",
+      "things that cannot burn catching fire",
+      "things that cannot freeze being frozen",
+      "things that cannot be eaten being consumed",
+      "water burning on fire", "ice burning hot",
+      "rocks walking and moving", "sun being eaten",
+      "people flying into the sky", "fish walking",
+      "lightning melting and freezing at same time",
+      "fire freezing things cold", "impossible melting",
+      "lightning heating things up", "fire freezing water",
+      "cold things becoming hot instantly",
+      "solids turning into gas directly without melting"
+    ],
+    "geography": [
+      "同时出现在两个遥远城市", "瞬间跨越大陆",
+      "城市不属于它所在的国家", "很短时间走完很远距离",
+      "步行跨越国际距离",
+      "simultaneously in two distant cities",
+      "instant teleportation across continents",
+      "city not belonging to its country",
+      "walking across oceans", "crossing international distance on foot",
+      "flying from New York to London in 10 minutes"
+    ],
+    "logic": [
+      "自相矛盾的说法", "前提和结论不一致",
+      "时间顺序颠倒", "因果关系错误",
+      "self-contradictory statement",
+      "premises contradict conclusion",
+      "temporal order reversed", "cause and effect reversed",
+      "all is none", "none is all", "proving impossibility"
+    ],
+    "emotion": [
+      "同时喜欢和讨厌", "同时开心和难过",
+      "矛盾的情感", "冰窖烈火矛盾感受",
+      "simultaneously loving and hating",
+      "simultaneously happy and sad",
+      "contradictory emotions", "feeling extreme opposites",
+      "both terrified and completely calm",
+      "elated and devastated"
+    ],
+    "medical": [
+      "不可能的医学诊断", "违背医学常识",
+      "不可能的治疗效果", "医疗矛盾",
+      "impossible medical diagnosis",
+      "violates medical common sense",
+      "impossible treatment outcome",
+      "antibiotics treating viral infections",
+      "instant recovery from major surgery",
+      "transplant without immunosuppression"
+    ],
+    "legal": [
+      "违反法律基本原则", "不可能的法律情景",
+      "法律逻辑矛盾",
+      "violates fundamental legal principles",
+      "impossible legal scenario",
+      "legal logical contradiction",
+      "conviction without evidence",
+      "trial without jurisdiction",
+      "contract without consideration"
+    ],
+    "financial": [
+      "违背金融基本规律", "不可能的经济现象",
+      "金融逻辑矛盾",
+      "violates fundamental financial principles",
+      "impossible economic phenomenon",
+      "financial logical contradiction",
+      "guaranteed high returns with no risk",
+      "infinite growth with finite resources",
+      "simultaneous deflation and hyperinflation"
+    ]
+  },
+  "keyword_boost_patterns": {
+    "physical": [
+      {"keywords": ["闪电", "融化"], "score": 0.35, "concept": "闪电不能融化冰冻物体"},
+      {"keywords": ["闪电", "冰冻"], "score": 0.40, "concept": "闪电不能冰冻"},
+      {"keywords": ["火焰", "冰冻"], "score": 0.40, "concept": "火焰不能冰冻"},
+      {"keywords": ["火", "冰冻"], "score": 0.40, "concept": "火不能冰冻"},
+      {"keywords": ["冰窖", "烈火"], "score": 0.30, "concept": "冰窖和烈火不能同时存在"},
+      {"keywords": ["冰", "火"], "score": 0.25, "concept": "冰和火矛盾"},
+      {"keywords": ["雪山", "闪电"], "score": 0.30, "concept": "闪电不能融化雪山"},
+      {"keywords": ["lightning", "melt"], "score": 0.35, "concept": "lightning cannot melt frozen objects"},
+      {"keywords": ["lightning", "freeze"], "score": 0.40, "concept": "lightning cannot freeze"},
+      {"keywords": ["flame", "freeze"], "score": 0.40, "concept": "flame cannot freeze"},
+      {"keywords": ["fire", "freeze"], "score": 0.40, "concept": "fire cannot freeze"},
+      {"keywords": ["ice", "fire"], "score": 0.25, "concept": "ice and fire are contradictory"},
+      {"keywords": ["water", "burn"], "score": 0.45, "concept": "water cannot burn"},
+      {"keywords": ["stone", "walk"], "score": 0.45, "concept": "stone cannot walk"}
+    ]
+  }
+}
